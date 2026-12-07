@@ -1,3 +1,16 @@
+/*
+Purpose:
+Creates a Department table to maintain
+college department information.
+
+Constraints used:
+1. PRIMARY KEY
+2. AUTO_INCREMENT
+3. NOT NULL
+4. UNIQUE
+5. DEFAULT
+*/
+
 CREATE TABLE department
 (
     department_id INT PRIMARY KEY AUTO_INCREMENT,
