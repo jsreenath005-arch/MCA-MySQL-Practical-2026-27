@@ -1,3 +1,14 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Day 01 - MySQL Basics
+Topic        : Database Creation followon
+Purpose      : use database named college_db
+Author       : Sreenath J
+Date         : 04-12-2026
+--------------------------------------------------
+*/
+
 USE college_db;
 
 INSERT INTO department(department_name,building)
