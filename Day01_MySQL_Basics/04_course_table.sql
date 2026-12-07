@@ -1,3 +1,16 @@
+/*
+Purpose:
+Creates a course table to store student details.
+
+Constraints used:
+1. PRIMARY KEY
+2. AUTO_INCREMENT
+3. NOT NULL
+4. UNIQUE
+5. CHECK
+6. FOREIGN KEY
+*/
+
 CREATE TABLE course
 (
     course_id INT PRIMARY KEY AUTO_INCREMENT,
